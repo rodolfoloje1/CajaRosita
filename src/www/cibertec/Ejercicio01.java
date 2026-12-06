@@ -99,7 +99,7 @@ public class Ejercicio01 implements ActionListener {
 		}
 	}
 	
-	// Variables Globales
+	// Variables Globales del ejercicio - commit
 	double precio, importeCompra, importeDescuento, importePagar;
 	int cantidad;
 	
